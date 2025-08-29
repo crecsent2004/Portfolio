@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>
+            Shreshtha Gangrade - Developer Protfolio
+        </title>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+        <style>
+            *{
+                margin : 0;
+                padding: 0; 
+            }
+            html{
+                scroll-behavior: smooth;
+            }
+    body {
+        background-color: rgb(1, 41, 28);
+        color : white;
+        font-family: 'Poppins', sans-serif;
+    }        
+
+    nav{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        height: 80px;
+        background-color: rgb(3, 56, 19);
+    }
+    nav ul{
+        display: flex;
+        justify-content: center;
+    }
+    nav ul li{
+        list-style: none;
+        margin: 0 23px;
+    }
+
+    nav ul li a{
+        text-decoration: none;
+        color:white;
+    }
+
+    nav ul li a:hover{
+        color:rgb(2, 94, 102);
+        font-size: 1.01rem;
+    }
+    
+    main hr{
+        border: 0;
+        background: rgb(1, 41, 28);
+        height: 1.2px;
+        margin: 40px 84px;
+    }
+
+    .left{
+        font-size: 0.9rem;
+    }
+
+    .firstsection {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        margin: 61px 0;
+    }
+
+    .firstsection > div{
+        width: 30%;
+    }
+
+    .leftsection{
+        font-size: 2.5rem;
+        margin: 30px 0;
+    }
+
+    .rightsection img{
+        width: 100%;
+        margin: 50px 0;
+    }
+
+    .lightgreen{
+        color: rgb(81, 160, 122);
+    }
+
+    .text-gray{
+        color: gray;
+        font-size: 1.0rem;
+    }
+    
+    #element{
+        color: rgb(81, 160, 122);
+    }
+
+    .aboutsection{
+        background-color: rgb(2,31,21);
+        color: white;
+        padding: 32px 149px;
+        text-align: left;
+    }
+    .aboutsection p{
+       font-size: 1.0rem;
+       line-height: 1.8;
+       margin-bottom: 20px;
+       color: rgb(186, 212, 169);
+    }
+
+    .servicessection{
+        padding: 60px 80px;
+        color: white;
+        text-align: center;
+    }
+    .servicessection h2{
+        font-size: 2rem;
+        margin-bottom: 40px;
+    }
+    .servicecontainer{
+        display: flex;
+        justify-content: space-around;
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+    .sectioncard{
+        background-color: rgb(3, 56, 19);
+        padding: 20px;
+        border-radius: 10px;
+        width: 250px;
+        box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        transition: transform 0.3s ease;
+    }
+    .servicecard:hover{
+        transform: traslateY(-5px);
+
+    }
+    .servicecard h3{
+        color:rgb(169, 236, 169);
+        margin: bottom 10px;
+    }
+    .servicecrad p{
+        font-size: 0.95rem;
+        line-height: 1.5;
+        color: rgb(200,240,200);
+    }
+
+    .secondSection{
+        max-width: 80vw;
+        margin: auto;
+        height: 80vh;
+    }
+    .secondSection h1{
+        font-size: 1.5rem;
+    }
+
+    .secondSection .box{
+        background: white;
+        width: 80vw;
+        height: 2px;
+        margin: 56px 0;
+        display: flex;
+    }
+
+    .secondSection .vertical{
+        height: 93px;
+        width: 1px;
+        background-color: white;
+        margin: 0 100px;
+    }
+    .timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 40px 0;
+}
+
+.wave-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  height: 100%;
+  width: 220px;
+  z-index: 0;
+}
+
+.timeline-item {
+  position: relative;
+  margin: 35px 0;
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+.timeline a {
+    text-decoration: none;
+    color: inherit;
+}
+.timeline a:visited {
+    color: inherit;
+}
+.timeline-item a:hover {
+    color: inherit;
+}
+
+.timeline-content {
+  background: rgb(3, 56, 19);
+  padding: 20px;
+  border-radius: 14px;
+  width: 38%;
+  z-index: 1;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+  margin: 20px 0;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;             
+  position: relative;
+}
+.timeline-content:hover {
+  transform: scale(1.08) translateY(-8px);  /* pops up + slight lift */
+  box-shadow: 0 12px 25px rgba(0,0,0,0.3);
+}
+
+.timeline-item:nth-child(odd) .timeline-content {
+  margin-right: auto;
+  text-align: right;
+}
+
+.timeline-item:nth-child(even) .timeline-content {
+  margin-left: auto;
+  text-align: left;
+}
+
+.timeline-content h3 {
+  color: rgb(169, 236, 169);
+  margin-bottom: 8px;
+  font-size: 20px;
+}
+
+.timeline-content p {
+  color: rgb(200, 240, 200);
+  line-height: 1.5;
+  font-size: 15px;
+}
+.timeline-title {
+  position: absolute;
+  align-items: center;           /* center horizontally */
+  transform: translate(109%, -67%);
+  font-size: 28px;
+  font-weight: bold;
+  color: #f2fdf7;
+  background: #034d29;
+  padding: 12px 24px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+  z-index: 2;
+}
+
+.timeline-item:first-of-type {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;                 /* space between text box and image */
+}
+
+
+.timeline-item:first-of-type .timeline-content {
+  order: 1;                  /* comes first -> left in a row */
+  width: clamp(280px, 40%, 460px);
+  margin: 0;
+  text-align: right;         
+  padding-right: 48px;       
+}
+
+
+.timeline-item:first-of-type .timeline-image {
+  order: 2;                  
+  width: clamp(260px, 40%, 460px);
+  padding-left: 48px;        
+}
+
+/* Image sizing + look */
+.timeline-item:first-of-type .timeline-image img {
+  width: 100%;
+  height: auto;              
+  max-height: 320px;         
+  object-fit: cover;        
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,.35);
+}
+
+/* Mobile fallback: stack nicely */
+@media (max-width: 820px) {
+  .timeline-item:first-of-type {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .timeline-item:first-of-type .timeline-content,
+  .timeline-item:first-of-type .timeline-image {
+    width: 100%;
+    padding: 0;
+    text-align: left;
+  }
+}
+/* Generic style for ALL project images */
+.timeline-image img {
+  width: 100%;              /* fills container width */
+  height: auto;             /* maintains aspect ratio */
+  max-width: 402px;         /* control width */
+  max-height: 317px;        /* control height */
+  object-fit: cover;        /* crop nicely if too big */
+  border-radius: 24px;      /* rounded corners */
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3); /* soft shadow */
+}
+.timeline-image img[src*="C2.png"],
+.timeline-image img[src*="C3.png"] {
+  position: relative;
+  top: -235px;   /* moves up */
+  left: -010;
+}
+/* Pad Disposal - content left, images right */
+.timeline-item.pad-disposal {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start; /* aligns images and content at top */
+  gap: 24px;
+  margin: 50px 0;
+}
+
+.timeline-item.pad-disposal .timeline-content {
+  order: 1;               /* content on left */
+  width: clamp(280px, 40%, 460px);
+  text-align: left;
+  padding-right: 24px;
+  margin-top: -200px;
+}
+
+.timeline-item.pad-disposal .timeline-image {
+  order: 2;               /* images on right */
+  width: clamp(260px, 40%, 460px);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: -200px;
+}
+
+.timeline-item.pad-disposal .timeline-image img {
+  width: 100%;
+  max-height: 280px;      
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+.timeline-item.sleep-tracker {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+}
+
+
+.timeline-item.sleep-tracker .timeline-image {
+    order: 1; 
+    width: clamp(260px, 40%, 460px);
+    padding-right: 24px; 
+}
+
+
+.timeline-item.sleep-tracker .timeline-content {
+    order: 2; 
+    width: clamp(280px, 40%, 460px);
+    text-align: right; 
+    padding-left: 24px; 
+    margin-top: -20px; 
+}
+.timeline-item.sleep-tracker .timeline-image img {
+    width: 100%;
+    height: auto;
+    max-height: 600px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.35);
+}
+
+
+/* Mobile fallback */
+@media (max-width: 820px) {
+  .timeline-item.sleep-tracker {
+      flex-direction: column;
+      gap: 16px;
+  }
+  .timeline-item.sleep-tracker .timeline-image,
+  .timeline-item.sleep-tracker .timeline-content {
+      width: 100%;
+      text-align: left;
+      padding: 0;
+      margin-top: 0;
+  }
+}
+/* Wave animation */
+.timeline-line {
+  animation: wave 5s infinite linear;
+}
+
+@keyframes wave {
+  0% { d: path("M0,100 Q50,80 100,100 T200,100 T300,100 T400,100"); }
+  50% { d: path("M0,100 Q50,120 100,100 T200,100 T300,100 T400,100"); }
+  100% { d: path("M0,100 Q50,80 100,100 T200,100 T300,100 T400,100"); }
+}
+
+/* Glow on hover */
+.timeline-box:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 25px rgba(0, 191, 255, 0.8);
+}
+
+/* Floating animation */
+@keyframes float {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+.timeline-box {
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Fade-in effect */
+.timeline-item {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.timeline-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.timeline-image img {
+  animation: float 4s ease-in-out infinite;
+}
+.wave-line path {
+  stroke-dasharray: 3000; /* length of path */
+  stroke-dashoffset: 3000;
+  animation: drawLine 5s ease forwards;
+}
+
+@keyframes drawLine {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+}
+.timeline-title {
+  animation: glowPulse 2s infinite alternate;
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 0 10px #034d29; }
+  100% { box-shadow: 0 0 30px #51a07a; }
+}
+.timeline-image img {
+  transition: transform 0.5s ease, box-shadow 0.3s ease;
+}
+
+.timeline-image img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 8px 20px rgba(0,255,150,0.5);
+}
+.timeline-item {
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease-out;
+}
+
+.timeline-item.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+.wave-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 220px;   /* keep as before */
+  height: 1300px; /* same as SVG viewBox max y */
+  z-index: 0;
+}
+
+.art-gallery {
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
+  padding: 100px 20px;
+  background: linear-gradient(180deg, #142722 0%, #0c4233 100%);
+  text-align: center;
+}
+
+.art-gallery h2 {
+  font-size: 2.5rem;
+  font-family: "Georgia", serif;
+  margin-bottom: 50px;
+  color: #ffffff;
+  letter-spacing: 2px;
+}
+
+.gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}
+
+.art-item {
+  background: #7ca4b3;
+  padding: 10px;
+  border: 3px solid #7ca4b3 ;
+  border-radius: 8px;
+  box-shadow: 4px 8px 20px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  max-width: 220px;
+  position: relative;
+  transform: rotate(-3deg);
+}
+
+.art-item:nth-child(even) {
+  transform: rotate(3deg);
+}
+
+.art-item img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 4px;
+}
+
+.art-item:hover {
+  transform: rotate(0deg) scale(1.05);
+  box-shadow: 6px 12px 25px rgba(0, 0, 0, 0.4);
+}
+
+.contact-section {
+  padding: 80px 20px;
+  text-align: center;
+  background: linear-gradient(135deg, #f9f9f9, #e3f2fd);
+  border-top: 5px solid #0d6efd;
+}
+
+.contact-section h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #0d6efd;
+}
+
+.contact-section p {
+  font-size: 1.1rem;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  margin: 5px 0;
+  font-size: 1rem;
+}
+
+.contact-info a {
+  color: #0d6efd;
+  text-decoration: none;
+}
+
+.contact-form {
+  max-width: 600px;
+  margin: 30px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 12px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 8px rgba(13, 110, 253, 0.3);
+}
+
+.contact-form button {
+  padding: 12px;
+  background: #0d6efd;
+  color: white;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  background: #0b5ed7;
+}
+
+.social-links {
+  margin-top: 30px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  font-size: 1.2rem;
+  text-decoration: none;
+  color: #0d6efd;
+  transition: 0.3s ease;
+}
+
+.social-links a:hover {
+  color: #0b5ed7;
+  text-decoration: underline;
+}
+
+.top-left-buttons {
+  position: fixed;
+  top: 15px;
+  left: 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 1000;
+}
+
+.small-btn {
+  background: rgba(255, 255, 255, 0.1); /* subtle, blends in */
+  color: #ddd;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  font-size: 0.8rem;
+  padding: 5px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.small-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  transform: scale(1.05);
+}
+/* Light theme */
+body.light-theme {
+    background-color: #f9f9f9; /* light background */
+    color: #1a1a1a;           /* dark text */
+}
+
+body.light-theme nav {
+    background-color: #70c16c;
+}
+
+body.light-theme nav ul li a {
+    color: #1a1a1a;
+}
+
+body.light-theme nav ul li a:hover {
+    color: #2a7a65;
+}
+
+body.light-theme .aboutsection {
+    background-color: #dff2e1;
+    color: #1a1a1a;
+}
+
+body.light-theme .servicessection .sectioncard,
+body.light-theme .timeline-content {
+    background-color: #33812e;
+    color: #1a1a1a;
+}
+
+body.light-theme .timeline-title {
+    background-color: #2a7a65;
+    color: #f9f9f9;
+}
+
+body.light-theme .art-gallery {
+    background: linear-gradient(180deg, #769874 0%, #7fa17c 100%);
+}
+
+body.light-theme .contact-section {
+    background: linear-gradient(135deg, #ffffff, #d0ebf7);
+    color: #1a1a1a;
+}
+
+body.light-theme .contact-form input,
+body.light-theme .contact-form textarea {
+    border: 2px solid #aaa;
+    background-color: #fff;
+    color: #1a1a1a;
+}
+
+body.light-theme .contact-form button {
+    background-color: #2a7a65;
+}
+
+body.light-theme .contact-form button:hover {
+    background-color: #1e5e4b;
+}
+
+body.light-theme .small-btn {
+    background: rgba(0, 0, 0, 0.05);
+    color: #1a1a1a;
+    border: 1px solid rgba(0,0,0,0.1);
+}
+
+body.light-theme .small-btn:hover {
+    background: rgba(0,0,0,0.1);
+    color: #000;
+}
+
+        </style>
+    </head>
+    <body>
+        <header>
+            <nav>
+                <div class = "left"> Shreshtha's Protfolio</div>
+                <div class = "right"></div>
+                    <ul> 
+                       <li><a href="#home">HOME</a></li>
+                       <li><a href="#about">ABOUT ME</a></li>
+                       <li><a href="#services">SERVICES</a></li>
+                       <li><a href="#projects-timeline">PROJECTS</a></li>
+                       <li><a href="#contact">CONTACT ME</a></li>
+                    </ul>
+            </nav>
+            <div class="top-left-buttons">
+  <a href="Resume.pdf" download>
+    <button class="small-btn">📄 Resume</button>
+  </a>
+  <button id="theme-toggle" class="small-btn">🌙</button>
+</div>
+
+            
+        </header>
+        <main>
+            <section class = "firstsection">
+                <div class = "leftsection">Hi! My name is <span class= "lightgreen">Shreshtha Gangrade</span>
+                    <div> and I am a passionate </div>
+                    <div></div><!--you can remove this to replace the animation text-->
+                    <span id="element"></span>
+
+                </div>
+                <div class = "rightsection">
+                    <img src="wd1.jpg" alt="">
+
+                </div>
+            </section>
+
+            <hr>
+            <section id="about" class="aboutsection">
+                <div class="aboutcontainer">
+                    <h2>About Me</h2>
+                    <p>
+                        Hi, I'm <strong>Shreshtha Gangrade</strong> – a Computer Science Engineering student specializing in Gaming Technology at VIT Bhopal. I love building immersive digital experiences and full-stack applications that combine creativity with real-world utility.
+                    </p>
+                    <p>
+                        I'm currently working on a variety of game development and full-stack projects and seeking opportunities to grow as a developer in game design, web development, or data analytics.
+                    </p>
+                </div>
+            </section>
+
+            <section id="services" class="servicessection">
+            <h2>My Services</h2>
+                <div class="servicecontainer">
+                    <div class="servicecard">
+                        <h3>Web development</h3>
+                        <p>I create responsive and interactive websites using HTML, CSS, JavaScript, and full-stack technologies like Node.js and MongoDB.</p>
+                    </div>
+                    <div class="servicecard">
+                        <h3>Game Development</h3>
+                        <p>Passionate about building 2D/3D games using Unity and C#. Experienced in designing gameplay logic and user interaction.</p>
+                    </div>
+                    <div class="servicecard">
+                        <h3>Data Analytics</h3>
+                        <p>Skilled in analyzing data trends using Python and ML models to bulid solutions with real-world impact like social-focused applications using SOL and more</p>
+                    </div>
+                </div>
+            </section>
+            <section id="projects-timeline" class="timeline-section">
+  <div class="timeline">
+    <!-- Wavey SVG line -->
+    <svg class="wave-line" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 1000" preserveAspectRatio="none">
+      <path d="M100 0 
+               Q150 80 100 160 
+               T100 320 
+               T100 480 
+               T100 640 
+               T100 780
+               T100 1080" 
+            stroke="#51a07a" stroke-width="8" fill="none"/>
+    </svg>
+
+    <!-- Centered Heading -->
+    <h2 class="timeline-title">My Project Journey</h2>
+
+    <!-- Timeline Items -->
+    <div class="timeline-item">
+        <div class="timeline-image">
+            <img src="P1.jpg" alt="Liquid Alchemy">
+        </div>
+      <div class="timeline-content">
+        <h3>🎮 Liquid Alchemy</h3>
+        <p>A 2D action-adventure game exploring the role of metamorphosis in gaming, designed with Unity & C#. 
+                Implemented recursive algorithms, search algorithms, and Monte Carlo Tree Search for intelligent gameplay. 
+                Enhances player problem-solving and creativity.</p>
+        <p><strong>Tech:</strong> Unity, C#,Python, Game Algorithms</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+        <a href="https://github.com/crecsent2004/Cutting-Samurai"> 
+      <div class="timeline-content">
+        <h3>⚔️ Cutting Samurai</h3>
+        <p>Gesture-based ninja game where players slice objects (like fruits) using real-time hand detection. 
+                Includes gesture-based controls for volume and navigation.</p>
+        <p><strong>Tech:</strong> HTML, CSS, JavaScript, Ellipse Detection, Gaussian Model</p>
+      </div>
+        </a>
+        <div class="timeline-image">
+            <img src="C2.png" alt="Cutting Samurai">
+        </div>
+    </div>
+
+
+    <div class="timeline-item pad-disposal">
+  <div class="timeline-content">
+    <a href="https://github.com/crecsent2004/Pad-disposal-machine-">
+      <h3>🤖 Pad Disposal (ML)</h3>
+      <p>A socially-focused ML project that detects and guides disposal of sanitary pads via a connected mobile app. 
+         Promotes hygiene and awareness using AI-based solutions.</p>
+      <p><strong>Tech:</strong> Python, ML, Blender model</p>
+    </a>
+  </div>
+  <div class="timeline-image">
+    <img src="epics1.png" alt="Pad-disposal-machine-">
+  </div>
+</div>
+
+<div class="timeline-item sleep-tracker">
+  <div class="timeline-image">
+      <img src="sleep tracker 01.jpg" alt="Sleep-Deprived">
+  </div>
+  <div class="timeline-content">
+      <a href="https://github.com/crecsent2004/sleep-tracker">
+          <h3>🌙 Sleep-Deprived App</h3>
+          <p>A full-stack web app helping users track and visualize their sleep patterns. 
+          Features authentication, data visualization with Chart.js, and RESTful APIs. 
+          Deployed for live use as a portfolio project.</p>
+          <p><strong>Tech:</strong> HTML, CSS, JavaScript, Node.js, Express.js, MongoDB, Chart.js</p>
+      </a>
+  </div>
+</div>
+</section>
+<section class="art-gallery">
+  <h2>Art Gallery</h2>
+  <div class="gallery">
+    <div class="art-item"><img src="Pic.jpeg" alt="Portrait 1"></div>
+    <div class="art-item"><img src="Pic2.jpeg" alt="Portrait 2"></div>
+    <div class="art-item"><img src="Pic3.jpeg" alt="Portrait 3"></div>
+    <div class="art-item"><img src="Pic4.jpeg" alt="Portrait 4"></div>
+    <div class="art-item"><img src="K.jpg" alt="Portrait 5"></div>
+    <div class="art-item"><img src="P.jpg" alt="Portrait 5"></div>
+  </div>
+</section>
+
+            <section class = "secondSection">
+            <span class = "text-gray">What I have done so far</span>
+            <h1> Work Experience </h1>
+
+            <div class="box">
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+                <div class="vertical"></div>
+            </div>
+            </section>
+
+            <section id="contact" class="contact-section">
+  <h2>Contact Me</h2>
+  <p>If you’d like to connect about opportunities, collaborations, or just say hi — feel free to reach out!</p>
+
+  <!-- Contact Info -->
+  <div class="contact-info">
+    <p><strong>Email:</strong> <a href="mailto:shreshtagangrade2004@gmail.com">shreshtagangrade2004@gmail.com</a></p>
+    <p><strong>Phone:</strong> <a href="tel:+916265177077">+91 6265177077</a></p>
+  </div>
+
+  <!-- Contact Form -->
+  <form class="contact-form">
+    <input type="text" name="name" placeholder="Your Name" required>
+    <input type="email" name="email" placeholder="Your Email" required>
+    <textarea name="message" rows="5" placeholder="Your Message" required></textarea>
+    <button type="submit">Send Message</button>
+  </form>
+
+  <!-- Social Links -->
+  <div class="social-links">
+    <a href="https://www.linkedin.com/in/shreshtha-gangrade-689690252/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/crecsent2004" target="_blank">GitHub</a>
+  </div>
+</section>
+
+        </main>
+
+        <script src="https://unpkg.com/typed.js@2.1.0/dist/typed.umd.js"></script>
+
+        <!--Setup and start animation-->
+        <script>
+        var typed = new Typed('#element', {
+        strings: ['Web developer', 'Graphic designer','Web designer','Game developer','Data analytic'],
+        typeSpeed: 50,
+         });
+        </script>
+        <script>
+const items = document.querySelectorAll('.timeline-item');
+
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('visible');
+    }
+  });
+}, { threshold: 0.2 });
+
+items.forEach(item => observer.observe(item));
+
+</script>
+<script>
+const toggleBtn = document.getElementById("theme-toggle");
+const body = document.body;
+
+toggleBtn.addEventListener("click", () => {
+  body.classList.toggle("light-theme");
+  if (body.classList.contains("light-theme")) {
+    toggleBtn.textContent = "🌞";
+  } else {
+    toggleBtn.textContent = "🌙";
+  }
+});
+</script>
+
+    </body>
+</html>
